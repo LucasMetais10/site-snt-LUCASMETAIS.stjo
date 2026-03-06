@@ -1,0 +1,58 @@
+body {
+    background-color: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+
+h1 {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 15px 25px;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+
+h2 {
+    font-weight: bold;
+    color: #002776;
+    margin-top: 20px;
+}
+
+
+p {
+    color: #2e7d32;
+    font-size: 1.1rem;
+}
+
+
+.accent {
+    font-weight: bold;
+    font-style: italic;
+    color: #002776;
+}
+
+
+.blink {
+    animation: flash 1.5s infinite;
+}
+@keyframes flash {
+    50% { opacity: 0.3; }
+}
+
+
+.photo-neymar {
+    width: 100%;     
+    max-width: 600px; 
+    height: auto;    
+    border: 3px solid #000;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.logo-santos {
+    width: 70px;
+    border: none;
+}
